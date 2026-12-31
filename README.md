@@ -15,7 +15,7 @@ Versions for ChatGPT and Perplexity will follow in separate repositories, so tha
 | `pod-manager.md` | Optional. A separate Project that maintains the Pod Brain of all your pods: review, better lessons, shared lessons and new versions of pod files. |
 | `skills/` | Optional, for advanced users. Four personal skills (`my-writing-style`, `my-backlog`, `belgium-news`, `pod-operations`) as ZIP files. Upload them via **Customize > Skills**. |
 | `CHANGELOG.md` | What changed in each version. |
-| `LICENSE.md` | The licence: CC BY-NC 4.0. |
+| `LICENSE` | The licence: CC BY-NC 4.0. |
 
 ## Getting started
 
@@ -62,4 +62,4 @@ Version 1.0.0. This version has not yet been tested with real users. Please repo
 
 ## Licence
 
-[CC BY-NC 4.0](LICENSE.md): free to share and adapt with attribution, not for commercial use. For commercial use, ask 8weeks-co for permission first.
+[CC BY-NC 4.0](LICENSE): free to share and adapt with attribution, not for commercial use. For commercial use, ask Data Merit BV (Mortsel, Belgium), the rights holder, for permission first.
